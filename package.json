@@ -1,0 +1,38 @@
+{
+  "name": "dollar-cost-averaging",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "backfill": "tsx scripts/backfill.ts",
+    "backfill-loop": "tsx scripts/backfill-loop.ts",
+    "daily-update": "tsx scripts/daily-update.ts",
+    "check-db": "tsx scripts/check-db.ts",
+    "ingest-2025": "tsx scripts/ingest-2025.ts",
+    "cron:daily": "tsx scripts/cron-daily-update.ts",
+    "cron:backfill": "tsx scripts/cron-backfill-slow.ts",
+    "db:summary": "tsx scripts/db-summary.ts"
+  },
+  "dependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "better-sqlite3": "^12.5.0",
+    "date-fns": "^3.0.6",
+    "next": "^14.0.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.10.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@types/react": "^18.2.46",
+    "@types/react-dom": "^18.2.18",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.3.3"
+  }
+}
